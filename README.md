@@ -33,6 +33,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=christyl753&layout=compact&theme=gruvbox" alt="Most used languages in Christ's projects" />
 </p>
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=christyl753&theme=0)](https://git-wrapped.com/profiles/christyl753)
 ---
 
 ### 📫 Contact & Socials
